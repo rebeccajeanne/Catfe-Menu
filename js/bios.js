@@ -5,7 +5,7 @@ const getID = document.getElementById.bind(document);
 
         
         //bio A open and close
-        /*
+        
         document.getElementById("nameA").addEventListener("click", openA);
         let bioA = getID("bioA_container");
         let mbioA = getID("mbioA_container");
@@ -39,7 +39,7 @@ const getID = document.getElementById.bind(document);
             }
           }
         }
-        */
+        
 
         //bio B open and close
         
@@ -152,7 +152,7 @@ const getID = document.getElementById.bind(document);
 
         
         //bio E open and close
-        
+        /*
         document.getElementById("nameE").addEventListener("click", openE);
         let bioE = getID("bioE_container");
         let mbioE = getID("mbioE_container");
@@ -185,7 +185,7 @@ const getID = document.getElementById.bind(document);
             }
           }
         }
-        
+        */
         
         //bio F open and close 
         
@@ -333,7 +333,7 @@ const getID = document.getElementById.bind(document);
         
 
         //bio J open and close
-        
+        /*
         document.getElementById("nameJ").addEventListener("click", openJ);
         let bioJ = getID("bioJ_container");
         let mbioJ = getID("mbioJ_container");
@@ -366,7 +366,7 @@ const getID = document.getElementById.bind(document);
             }
           }
         }
-        
+        */
         
         //bio K open and close
 
